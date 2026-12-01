@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Checkout | STYLEORA</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="site-header simple"><a class="brand" href="index.html">STYLE<span>ORA</span></a><a href="cart.html">← Back to bag</a></header>
+<main class="page"><h1>Delivery details</h1><div class="checkout-layout"><form id="checkoutForm" class="panel">
+<h3>Customer and delivery information</h3>
+<label>Full name<input name="name" required minlength="2"></label>
+<label>Mobile number<input name="phone" type="tel" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Address<textarea name="address" required minlength="8" rows="3"></textarea></label>
+<div class="form-row"><label>City<input name="city" required></label><label>State<input name="state" required></label></div>
+<label>PIN code<input name="pincode" required pattern="[0-9]{6}" maxlength="6"></label>
+<button class="primary" type="submit">Continue to payment →</button></form><aside id="checkoutSummary" class="panel"></aside></div></main>
+<script type="module" src="js/checkout.js"></script></body></html>

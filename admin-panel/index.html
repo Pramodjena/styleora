@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STYLEORA | Admin Studio</title><link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div id="loginView" class="login-wrap">
+    <form id="loginForm" class="login-card">
+      <div class="brand">STYLE<span>ORA</span></div><p class="eyebrow">ADMIN STUDIO</p><h1>Welcome back</h1>
+      <p class="muted">Demo access for classroom practice.</p>
+      <label>Email<input id="adminEmail" type="email" required value="admin@styleora.demo"></label>
+      <label>Password<input id="adminPassword" type="password" required value="Styleora@123"></label>
+      <button class="btn primary" type="submit">Sign in</button><p id="loginError" class="error"></p>
+      <p class="demo-note">Demo credentials are visible in this source code. This is NOT secure authentication.</p>
+    </form>
+  </div>
+  <div id="appView" class="app hidden">
+    <aside class="sidebar"><a class="brand" href="#">STYLE<span>ORA</span></a><p class="eyebrow">ADMIN STUDIO</p>
+      <button class="nav active" data-view="overview">▦ &nbsp; Overview</button>
+      <button class="nav" data-view="products">▣ &nbsp; Products</button>
+      <button class="nav" data-view="orders">▤ &nbsp; Orders</button>
+      <div class="sidebar-bottom"><span>Classroom demo</span><button id="logoutButton" class="nav">↪ &nbsp; Sign out</button></div>
+    </aside>
+    <main class="main"><header class="topbar"><div><p class="eyebrow">STYLEORA MANAGEMENT</p><h1 id="pageTitle">Overview</h1></div><span class="admin-pill">ADMIN</span></header>
+      <div id="notice" class="notice hidden"></div>
+      <section id="overviewView" class="view">
+        <div class="stats"><article class="stat"><span>Total products</span><strong id="productCount">—</strong></article><article class="stat"><span>Total orders</span><strong id="orderCount">—</strong></article><article class="stat"><span>Pending orders</span><strong id="pendingCount">—</strong></article><article class="stat"><span>Order value</span><strong id="orderValue">—</strong></article></div>
+        <article class="panel"><div class="panel-head"><div><p class="eyebrow">LATEST ACTIVITY</p><h2>Recent orders</h2></div><button class="btn light" data-goto="orders">View all orders</button></div><div id="recentOrders" class="table-wrap"></div></article>
+      </section>
+      <section id="productsView" class="view hidden">
+        <article class="panel"><div class="panel-head"><div><p class="eyebrow">CATALOGUE</p><h2>Manage products</h2></div><button id="addProductButton" class="btn primary">+ Add product</button></div><div id="productTable" class="table-wrap"></div></article>
+      </section>
+      <section id="ordersView" class="view hidden">
+        <article class="panel"><div class="panel-head"><div><p class="eyebrow">FULFILMENT</p><h2>Customer orders</h2></div><button id="refreshOrders" class="btn light">Refresh</button></div><div id="ordersTable" class="table-wrap"></div></article>
+      </section>
+    </main>
+  </div>
+  <dialog id="productDialog"><form id="productForm" class="dialog-card">
+    <div class="panel-head"><div><p class="eyebrow">CATALOGUE EDITOR</p><h2 id="dialogTitle">Add product</h2></div><button type="button" id="closeDialog" class="icon-btn" aria-label="Close">✕</button></div>
+    <input type="hidden" id="productId">
+    <label>Product name<input id="productName" required maxlength="80"></label>
+    <div class="form-grid"><label>Category<select id="productCategory"><option>Men</option><option>Women</option><option>Kids</option><option>Footwear</option><option>Accessories</option></select></label><label>Price (₹)<input id="productPrice" type="number" min="1" required></label></div>
+    <div class="form-grid"><label>Old price (₹)<input id="productOldPrice" type="number" min="0" required></label><label>Stock quantity<input id="productStock" type="number" min="0" required></label></div>
+    <label>Image URL<input id="productImage" type="url" placeholder="https://..." required></label><label>Description<textarea id="productDescription" rows="3" required></textarea></label>
+    <div class="dialog-actions"><button type="button" id="cancelDialog" class="btn light">Cancel</button><button class="btn primary" type="submit">Save product</button></div>
+  </form></dialog>
+  <script type="module" src="js/admin.js"></script>
+</body></html>

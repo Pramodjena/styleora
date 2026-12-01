@@ -1,0 +1,136 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Men Casual Shirt",
+      "category": "Men",
+      "price": 999,
+      "oldPrice": 1499,
+      "image": "https://placehold.co/600x750/f3e8e8/333?text=Men+Casual+Shirt",
+      "description": "Comfortable everyday cotton casual shirt.",
+      "stock": 15
+    },
+    {
+      "id": "2",
+      "name": "Women Floral Dress",
+      "category": "Women",
+      "price": 1499,
+      "oldPrice": 1999,
+      "image": "https://placehold.co/600x750/f5e7ed/333?text=Floral+Dress",
+      "description": "A light floral dress for a relaxed look.",
+      "stock": 10
+    },
+    {
+      "id": "3",
+      "name": "Kids Casual T-Shirt",
+      "category": "Kids",
+      "price": 499,
+      "oldPrice": 799,
+      "image": "https://placehold.co/600x750/e8edf5/333?text=Kids+T-Shirt",
+      "description": "Soft cotton t-shirt for everyday play.",
+      "stock": 20
+    },
+    {
+      "id": "4",
+      "name": "Men Denim Jeans",
+      "category": "Men",
+      "price": 1799,
+      "oldPrice": 2499,
+      "image": "https://placehold.co/600x750/e7eaf0/333?text=Denim+Jeans",
+      "description": "Classic slim-fit denim jeans.",
+      "stock": 12
+    },
+    {
+      "id": "5",
+      "name": "Women Casual Top",
+      "category": "Women",
+      "price": 899,
+      "oldPrice": 1299,
+      "image": "https://placehold.co/600x750/f5eee5/333?text=Casual+Top",
+      "description": "A versatile top for everyday styling.",
+      "stock": 8
+    },
+    {
+      "id": "6",
+      "name": "Kids Party Wear",
+      "category": "Kids",
+      "price": 1299,
+      "oldPrice": 1699,
+      "image": "https://placehold.co/600x750/f2e8e5/333?text=Party+Wear",
+      "description": "Comfortable outfit for special occasions.",
+      "stock": 5
+    },
+    {
+      "id": "7",
+      "name": "Men Running Sneakers",
+      "category": "Footwear",
+      "price": 1999,
+      "oldPrice": 2799,
+      "image": "https://placehold.co/600x750/e9edf0/333?text=Running+Sneakers",
+      "description": "Lightweight sneakers for daily movement.",
+      "stock": 9
+    },
+    {
+      "id": "8",
+      "name": "Women Everyday Flats",
+      "category": "Footwear",
+      "price": 699,
+      "oldPrice": 999,
+      "image": "https://placehold.co/600x750/f3e9e8/333?text=Everyday+Flats",
+      "description": "Easy-to-wear flats for everyday comfort.",
+      "stock": 14
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Men"
+    },
+    {
+      "id": "2",
+      "name": "Women"
+    },
+    {
+      "id": "3",
+      "name": "Kids"
+    },
+    {
+      "id": "4",
+      "name": "Footwear"
+    }
+  ],
+  "orders": [
+    {
+      "customer": {
+        "name": "Alden Hurst",
+        "phone": "1234567890",
+        "email": "binov@mailinator.com",
+        "address": "Deserunt illo quam p",
+        "city": "Reprehenderit tempor",
+        "state": "Dolores sequi except",
+        "pincode": "123456"
+      },
+      "items": [
+        {
+          "id": "1",
+          "name": "Men Casual Shirt",
+          "category": "Men",
+          "price": 999,
+          "oldPrice": 1499,
+          "image": "https://placehold.co/600x750/f3e8e8/333?text=Men+Casual+Shirt",
+          "description": "Comfortable everyday cotton casual shirt.",
+          "stock": 15,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 999,
+      "delivery": 49,
+      "total": 1048,
+      "paymentMethod": "Cash on Delivery",
+      "paymentStatus": "Pending",
+      "orderStatus": "Delivered",
+      "createdAt": "2026-12-01T16:13:04.928Z",
+      "id": 1
+    }
+  ]
+}

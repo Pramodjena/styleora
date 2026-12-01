@@ -1,0 +1,3 @@
+const box=document.getElementById("orderConfirmation"),id=new URLSearchParams(location.search).get("id"),order=JSON.parse(sessionStorage.getItem("styleoraLastOrder")||"null");
+if(!order||String(order.id)!==String(id)){box.innerHTML="<p>Confirmation is unavailable in this browser session. Check the /orders API.</p>";}
+else{box.innerHTML=`<p>Thank you, <b>${order.customer.name}</b>.</p><p>Order reference: <b>#${order.id}</b></p><p>Total: <b>₹${Number(order.total).toLocaleString("en-IN")}</b></p><p>Payment method: <b>${order.paymentMethod}</b></p><p>Payment status: <b>${order.paymentStatus}</b></p><p>Order status: <b>${order.orderStatus}</b></p>`;}

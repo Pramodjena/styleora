@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Demo payment | STYLEORA</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="site-header simple"><a class="brand" href="index.html">STYLE<span>ORA</span></a><a href="checkout.html">← Back</a></header>
+<main class="page"><h1>Choose payment method</h1><div class="checkout-layout"><form id="paymentForm" class="panel">
+<div class="warning"><b>Demo only:</b> No real payment is processed. Never enter real card details, UPI IDs or PINs.</div>
+<label class="payment-option"><input type="radio" name="paymentMethod" value="Cash on Delivery" checked> Cash on Delivery (simulated)</label>
+<label class="payment-option"><input type="radio" name="paymentMethod" value="Demo UPI"> UPI demo (simulated)</label>
+<label class="payment-option"><input type="radio" name="paymentMethod" value="Demo Card"> Card demo (simulated)</label>
+<button class="primary" id="placeOrderButton" type="submit">Place demo order</button></form><aside id="paymentSummary" class="panel"></aside></div></main>
+<script type="module" src="js/payment.js"></script></body></html>
